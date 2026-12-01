@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30 11:27:00+07:00",
+  "generated_at": "2026-12-01 19:05:00+07:00",
   "data_source": "Open-Meteo Air Quality (CAMS model data)",
   "cities": {
     "hanoi": {
-      "origin": "2026-11-30 11:00:00",
-      "pm25_now": 35.6,
-      "pm25_nowcast": 40.6,
-      "aqi_now": 113,
+      "origin": "2026-12-01 19:00:00",
+      "pm25_now": 36.0,
+      "pm25_nowcast": 39.3,
+      "aqi_now": 110,
       "level": "usg",
-      "pm25_mean24_past": 41.3,
-      "forecast_mean24_q50": 54.8,
+      "pm25_mean24_past": 76.0,
+      "forecast_mean24_q50": 29.9,
       "p_exceed": {
-        "qcvn": 0.552,
-        "who": 0.999
+        "qcvn": 0.211,
+        "who": 0.997
       }
     },
     "hcmc": {
-      "origin": "2026-11-30 11:00:00",
-      "pm25_now": 14.7,
-      "pm25_nowcast": 17.5,
-      "aqi_now": 67,
+      "origin": "2026-12-01 19:00:00",
+      "pm25_now": 39.2,
+      "pm25_nowcast": 34.2,
+      "aqi_now": 98,
       "level": "moderate",
-      "pm25_mean24_past": 21.0,
-      "forecast_mean24_q50": 22.4,
+      "pm25_mean24_past": 25.6,
+      "forecast_mean24_q50": 31.5,
       "p_exceed": {
-        "qcvn": 0.012,
-        "who": 0.994
+        "qcvn": 0.014,
+        "who": 0.998
       }
     }
   }
